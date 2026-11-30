@@ -1,5 +1,7 @@
 # HARMA - «Кодекс Хармы», таблица .CT и сохранение (v1.0)
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/harma/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
+
 Внутриигровое мод-меню «Кодекс Хармы» (12 функций с мгновенным обновлением HUD), русская таблица Cheat Engine (8 скриптов) и готовое сохранение для **HARMA** (`v0.7.2.9`, `build 26966361`, Windows и Steam Deck).
 
 ## Скачать

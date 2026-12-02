@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/harma/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
+
+# HARMA - Mod Menu & Cheat Engine Table (.CT)
+
+Codex of HARMA mod menu (12 options), 8-script .CT table, and save file, plus 7,825-line Russian localization with Alegreya HL and 52 button sprites.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- 7,825 Russian localization lines (cards, artifacts, events, dialogue, 147 achievements), Alegreya HL font, and 52 redrawn menu button sprites
+- Codex of HARMA mod menu (12 options): god mode, infinite MP/Focus/Runes, +100 Shield, 1 HP enemies, gold, SP, speed, and live HUD
+- Offset-free HARMA_RU_v1.0.CT table (8 scripts) and starter save (Habena Belua, Dimensional Rift, and 500 Worldstones)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1fc7ec0a1d3d2048d94db70db8cb79bbf840e636e20990b8eeb3689af8dd8) · [HARMA-Full-RU-v1.0.zip - 2/67](https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264) · [HARMA-Trainer-RU-v1.0.zip - 1/72](https://www.virustotal.com/gui/file/bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7) · [HARMA-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/harma/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # HARMA - «Кодекс Хармы», таблица .CT и сохранение (v1.0)
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/harma/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**

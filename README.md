@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1fc7ec0a1d3d2048d94db70db8cb79bbf840e636e20990b8eeb3689af8dd8) · [HARMA-Full-RU-v1.0.zip - 2/67](https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264) · [HARMA-Trainer-RU-v1.0.zip - 1/72](https://www.virustotal.com/gui/file/bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7) · [HARMA-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/harma/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -49,8 +49,8 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 
 ## Установка
 
-1. **Сборка 2-в-1 (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `HARMA-Full-Setup.exe`.
-2. **Только мод-меню (Windows):** распакуйте `HARMA-Trainer-RU-v1.0.zip` и запустите `HARMA-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Сборка 2-в-1 (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `winhttp.dll (0 .exe)`.
+2. **Только мод-меню (Windows):** распакуйте `HARMA-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
 3. **Steam Deck / Linux (Proton):** выполните в папке архива `sh install-steamdeck.sh`.
 4. В игре открывайте «Кодекс Хармы» клавишей `F1`, `F2` или `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..8` работают без открытия окна.
 5. **Удаление:** запустите установщик снова и нажмите **«Удалить мод-меню»** / **«Вернуть оригинал»** (или `sh install-steamdeck.sh --uninstall`).

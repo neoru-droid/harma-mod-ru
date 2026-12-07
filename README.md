@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/harma/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/harma/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
 
 # HARMA - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # HARMA - «Кодекс Хармы», таблица .CT и сохранение (v1.0)
 
@@ -40,16 +40,16 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 
 ## Скачать
 
-- **[Полное издание 2-в-1 (перевод + «Кодекс Хармы») на Boosty (ранний доступ 7 дней: подписка от 120 ₽ или разовая покупка 150 ₽, далее открыто всем)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
+- **[Мод-меню «Кодекс Хармы» на GitHub Releases](https://github.com/neoru-droid/harma-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
 - **[Бесплатная таблица .CT и готовое сохранение на GitHub Releases](https://github.com/neoru-droid/harma-mod-ru/releases)**
 - **[Отдельный русификатор текста, шрифтов и кнопок меню](https://github.com/neoru-droid/harma-ru)**
 - **[Страница игры на витрине](https://neoru-droid.github.io/games/harma/)**
 
-![HARMA - «Кодекс Хармы» и русификатор 2-в-1](docs/screenshots/cover_wide.png)
+![HARMA - «Кодекс Хармы»](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Сборка 2-в-1 (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `winhttp.dll (0 .exe)`.
+1. **Полный архив (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `winhttp.dll (0 .exe)`.
 2. **Только мод-меню (Windows):** распакуйте `HARMA-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
 3. **Steam Deck / Linux (Proton):** выполните в папке архива `sh install-steamdeck.sh`.
 4. В игре открывайте «Кодекс Хармы» клавишей `F1`, `F2` или `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..8` работают без открытия окна.
@@ -94,7 +94,7 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 
 Заметили баг после патча игры - пишите в [Issues](https://github.com/neoru-droid/harma-mod-ru/issues).
 
-Предложить свою игру в очередь (`350 ₽`) или заказать разбор вне очереди (`750 ₽`) можно на [Boosty](https://boosty.to/cd_tixo).
+Все сборки открыты. Поддержать разработку и предложить одиночную игру можно добровольно на [Boosty](https://boosty.to/cd_tixo).
 
 Все проекты автора: [каталог на сайте](https://neoru-droid.github.io/) · [каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid)
 

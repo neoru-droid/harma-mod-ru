@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/harma/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
+[Русский ↓](#user-content-ru) · [All Games Catalog](https://neoru-droid.github.io/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
 
 # HARMA - Mod Menu & Cheat Engine Table (.CT)
 
@@ -16,13 +16,13 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows extract and use `winhttp.dll` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `winhttp.dll`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1fc7ec0a1d3d2048d94db70db8cb79bbf840e636e20990b8eeb3689af8dd8) · [HARMA-Full-RU-v1.0.zip - 2/67](https://www.virustotal.com/gui/file/8891ce814073832239134ecbec8267d542350df26093e63430b116e279034264) · [HARMA-Trainer-RU-v1.0.zip - 1/72](https://www.virustotal.com/gui/file/bac43ce0f27b9826ba863fda49a668528ffb1ea3bf88dd3812a00907a7d6c5c7) · [HARMA-CheatMod-RU-v1.0.zip - 0/72](https://www.virustotal.com/gui/file/61ba4638a6f54e6f442b0dd1e0de5abbf77b1524c3e2985e9e2fede1ffd53ae2)
 
 ## Links
 
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/harma/)
+- [All Games Catalog](https://neoru-droid.github.io/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
@@ -34,7 +34,7 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 
 # HARMA - «Кодекс Хармы», таблица .CT и сохранение (v1.0)
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/harma/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
 
 Внутриигровое мод-меню «Кодекс Хармы» (12 функций с мгновенным обновлением HUD), русская таблица Cheat Engine (8 скриптов) и готовое сохранение для **HARMA** (`v0.7.2.9`, `build 26966361`, Windows и Steam Deck).
 
@@ -43,14 +43,14 @@ VirusTotal: [HARMA-RU-v1.0.zip - 3/66](https://www.virustotal.com/gui/file/38d1f
 - **[Мод-меню «Кодекс Хармы» на GitHub Releases](https://github.com/neoru-droid/harma-mod-ru/releases)** · **[Boosty](https://boosty.to/cd_tixo/posts/41207992-821b-4d2f-a998-b11eff1c922a)**
 - **[Бесплатная таблица .CT и готовое сохранение на GitHub Releases](https://github.com/neoru-droid/harma-mod-ru/releases)**
 - **[Отдельный русификатор текста, шрифтов и кнопок меню](https://github.com/neoru-droid/harma-ru)**
-- **[Страница игры на витрине](https://neoru-droid.github.io/games/harma/)**
+- **[Страница игры на витрине](https://neoru-droid.github.io/)**
 
 ![HARMA - «Кодекс Хармы»](docs/screenshots/cover_wide.png)
 
 ## Установка
 
-1. **Полный архив (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `winhttp.dll (0 .exe)`.
-2. **Только мод-меню (Windows):** распакуйте `HARMA-Trainer-RU-v1.0.zip` и запустите `winhttp.dll (0 .exe)` -> **«Установить мод-меню»**.
+1. **Полный архив (Windows):** распакуйте `HARMA-Full-RU-v1.0.zip`, закройте игру и запустите `winhttp.dll`.
+2. **Только мод-меню (Windows):** распакуйте `HARMA-Trainer-RU-v1.0.zip` и запустите `winhttp.dll` -> **«Установить мод-меню»**.
 3. **Steam Deck / Linux (Proton):** выполните в папке архива `sh install-steamdeck.sh`.
 4. В игре открывайте «Кодекс Хармы» клавишей `F1`, `F2` или `L3 + R3` на геймпаде. Быстрые клавиши `Alt+1..8` работают без открытия окна.
 5. **Удаление:** запустите установщик снова и нажмите **«Удалить мод-меню»** / **«Вернуть оригинал»** (или `sh install-steamdeck.sh --uninstall`).
